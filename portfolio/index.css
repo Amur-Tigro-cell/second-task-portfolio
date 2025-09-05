@@ -1,0 +1,91 @@
+
+body {
+  height:100%
+  margin:0;
+  font-family:Arial, sans-serif;
+  line-height:1.6;
+  background: #f9f9f9;
+  color: #0d0d0d;
+  display: flex;
+  flex-direction:column;
+
+}
+main{
+  flex:1;
+}
+
+header {
+  background: #333;
+  color: #222222;
+  padding:1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  animation: slideInLeft 1s ease-out;
+}
+
+header a {
+  color: #f9f9f9;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+header a:hover {
+  color: yellow;
+  transform: scale(1.1);
+}
+
+
+h2 {
+  margin-top: 0;
+  color: #131313;
+  animation: fadeIn 1.5s ease-in;
+}
+
+p {
+  animation: fadeInRight 1.5s ease-in;
+}
+
+img {
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 0 #3112631a;
+  transition: transform 0.5s ease;
+  animation: fadeInRight 1.5s ease-in;
+}
+
+img:hover {
+  transform: scale(1.05) rotate(5deg);
+}
+
+
+footer {
+  background:#333;
+  font-size: 0.9rem;
+  padding:1rem;
+  text-align: center;
+}
+
+footer td {
+  color: #f9f9f9;
+  animation: fadeIn 2s ease-in;
+}
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInRight {
+  from { transform: translateX(50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
